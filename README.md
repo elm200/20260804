@@ -1,5 +1,7 @@
 # life_quotes
 
+<img src="docs/screenshot.png" alt="20260804 スクリーンショット" width="480">
+
 名言をランダムに表示するコマンドラインツールを、C・awk・bash・POSIX sh(dash)の4通りで実装し、実行速度を比較したプロジェクト。
 
 ## 概要
